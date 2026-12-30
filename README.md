@@ -10,9 +10,7 @@ These independent projects use fictional data. The figures below describe reprod
 | Project | Decision to examine | Evidence in the demonstration |
 |---|---|---|
 | [Enterprise Data Quality & Governance](https://github.com/bairdgbaird/enterprise-data-quality) | Which records need attention, and who owns them? | Trace 102 exceptions to 95 records in a Tableau worklist. |
-| [Modern Analytics Architecture](https://github.com/bairdgbaird/modern-analytics-architecture) | Can reporting move to a new pipeline? | Reconcile rent and occupancy across regions, then test what happens when a load fails. |
 | [Conversational Analytics](https://github.com/bairdgbaird/conversational-analytics) | When should a data assistant answer or decline? | Inspect the SQL, scoped results and 16 offline evaluation cases. |
-| [Applied AI Governance & Evaluation](https://github.com/bairdgbaird/applied-ai-governance) | Which AI proposals need specialist review? | Follow five proposals through risk, oversight and cost checks. The highest-scoring case requires escalation. |
 
 ## Connect
 
