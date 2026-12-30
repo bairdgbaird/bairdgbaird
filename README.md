@@ -1,25 +1,18 @@
 # Gabriel Baird
 **Enterprise data, analytics & applied AI leadership**
 
-I build and lead data and analytics capabilities that help organizations make better decisions, trust their information and reduce recurring manual work. My professional work spans data strategy, BI platforms, data engineering, governance, automation, applied AI and multidisciplinary technical-team leadership.
+I lead teams that build data platforms, reporting systems and AI applications. My work starts with a business decision. Who owns the underlying data? How do we know the numbers agree? When should a system defer to a person?
 
 ## Selected technical portfolio
 
-The independently developed examples below use fictional data and original public-safe reference implementations. They illustrate architecture and decision-making patterns; they are not employer systems or production performance claims.
+These independent projects use fictional data. The figures below describe reproducible examples. They measure neither employer performance nor realized savings.
 
-| Project | What it demonstrates |
-|---|---|
-| [Enterprise Data Quality & Governance](https://github.com/bairdgbaird/enterprise-data-quality) | Reusable validation rules, exception monitoring, ownership and Tableau reporting |
-| [Conversational Analytics](https://github.com/bairdgbaird/conversational-analytics) | Schema grounding, read-only query controls, synthetic entitlement tests and evaluation |
-| [Modern Analytics Architecture](https://github.com/bairdgbaird/modern-analytics-architecture) | Dimensional modeling, trusted metrics, reconciliation and controlled modernization |
-| [Applied AI Governance & Evaluation](https://github.com/bairdgbaird/applied-ai-governance) | Risk-aware prioritization, capacity and cost scenarios, human oversight and pilot evaluation |
-
-## Professional focus
-
-- Translate executive and business priorities into governed data products and technology roadmaps.
-- Lead teams that deliver repeatable analytics, engineering and automation capabilities.
-- Evaluate where AI creates business value and how to implement it with appropriate controls.
-- Communicate technical decisions, trade-offs and outcomes in business terms.
+| Project | Decision to examine | Evidence in the demonstration |
+|---|---|---|
+| [Enterprise Data Quality & Governance](https://github.com/bairdgbaird/enterprise-data-quality) | Which records need attention, and who owns them? | Trace 102 exceptions to 95 records in a Tableau worklist. |
+| [Modern Analytics Architecture](https://github.com/bairdgbaird/modern-analytics-architecture) | Can reporting move to a new pipeline? | Reconcile rent and occupancy across regions, then test what happens when a load fails. |
+| [Conversational Analytics](https://github.com/bairdgbaird/conversational-analytics) | When should a data assistant answer or decline? | Inspect the SQL, scoped results and 16 offline evaluation cases. |
+| [Applied AI Governance & Evaluation](https://github.com/bairdgbaird/applied-ai-governance) | Which AI proposals need specialist review? | Follow five proposals through risk, oversight and cost checks. The highest-scoring case requires escalation. |
 
 ## Connect
 
